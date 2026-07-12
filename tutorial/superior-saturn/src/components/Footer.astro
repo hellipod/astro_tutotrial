@@ -1,0 +1,20 @@
+---
+import Social from "../components/Social.astro";
+const platform = "github";
+const username = "hellipod";
+---
+
+<footer>
+  <Social platform="twitter" username="astrodotbuild" /> <br>
+  <Social platform="github" username="withastro" /> <br>
+  <Social platform="youtube" username="astrodotbuild" /> <br>
+
+  <p>Wer das liest, ist doof!</p>
+</footer>
+<style>
+  footer {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+</style>
